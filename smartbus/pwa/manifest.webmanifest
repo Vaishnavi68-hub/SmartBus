@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "SmartBus — Know Your Bus",
+  "short_name": "SmartBus",
+  "description": "Conductor-reported bus occupancy for a more informed commute.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102a43",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
